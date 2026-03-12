@@ -1,3 +1,9 @@
+// ===== Supabase Setup =====
+const supabase = window.supabase.createClient(
+  'https://dvcojagqscxnkkublmdf.supabase.co',
+  'sb_publishable_5xyrjZg0wdaoFWyZw8LLIg_bScsycM9'
+);
+
 // ===== Mobile Navigation =====
 const mobileToggle = document.getElementById('mobile-toggle');
 const nav = document.getElementById('nav');
@@ -71,11 +77,11 @@ document.querySelectorAll(
 });
 
 // ===== Form Handling =====
-function handleFormSubmit(formId, successMessage) {
+async function handleFormSubmit(formId, table, successMessage) {
   const form = document.getElementById(formId);
   if (!form) return;
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const btn = form.querySelector('button[type="submit"]');
@@ -84,24 +90,29 @@ function handleFormSubmit(formId, successMessage) {
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
     btn.disabled = true;
 
-    // Simulate form submission
-    setTimeout(() => {
+    const data = Object.fromEntries(new FormData(form));
+    const { error } = await supabase.from(table).insert([data]);
+
+    if (error) {
+      btn.innerHTML = '<i class="fas fa-times"></i> Error. Try again.';
+      btn.style.background = '#dc3545';
+    } else {
       btn.innerHTML = '<i class="fas fa-check"></i> ' + successMessage;
       btn.style.background = '#28a745';
+      form.reset();
+    }
 
-      setTimeout(() => {
-        form.reset();
-        btn.innerHTML = originalText;
-        btn.style.background = '';
-        btn.disabled = false;
-      }, 2500);
-    }, 1200);
+    setTimeout(() => {
+      btn.innerHTML = originalText;
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 2500);
   });
 }
 
-handleFormSubmit('quote-form', 'Quote Requested!');
-handleFormSubmit('contact-form', 'Message Sent!');
-handleFormSubmit('newsletter-form', 'Subscribed!');
+handleFormSubmit('quote-form', 'quotes', 'Quote Requested!');
+handleFormSubmit('contact-form', 'contacts', 'Message Sent!');
+handleFormSubmit('newsletter-form', 'newsletter', 'Subscribed!');
 
 // ===== Active Nav Highlight =====
 const sections = document.querySelectorAll('section[id]');
