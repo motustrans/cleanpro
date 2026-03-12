@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanPro - House & Commercial Cleaning Services</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span><i class="fas fa-clock"></i> Mon – Sun: 8:00 AM – 6:00 PM</span>
+        <span><i class="fas fa-envelope"></i> info@cleanpro.com</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Clean<strong>Pro</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#services">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#services">Commercial Cleaning</a></li>
+              <li><a href="#services">Residential Cleaning</a></li>
+              <li><a href="#services">Deep Cleaning</a></li>
+              <li><a href="#services">Move-In / Move-Out</a></li>
+              <li><a href="#services">Carpet Cleaning</a></li>
+              <li><a href="#services">Post-Construction</a></li>
+            </ul>
+          </li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+14035551234" class="header-phone">
+          <i class="fas fa-phone"></i> (403) 555-1234
+        </a>
+        <a href="#quote" class="btn btn-primary btn-sm">Get a Quote</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-badge">Trusted Cleaning Professionals</span>
+        <h1>House &amp; Commercial<br>Cleaning Services</h1>
+        <p>We deliver spotless results for homes and businesses. Professional, reliable, and eco-friendly cleaning you can count on.</p>
+        <div class="hero-buttons">
+          <a href="#quote" class="btn btn-primary btn-lg">Get Free Quote</a>
+          <a href="#services" class="btn btn-outline btn-lg">Our Services</a>
+        </div>
+      </div>
+
+      <div class="hero-form-card" id="quote">
+        <h3>Request a Free Quote</h3>
+        <p>Fill in the details and we'll get back to you shortly.</p>
+        <form id="quote-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="tel" placeholder="Phone Number" required>
+          <input type="email" placeholder="Email Address" required>
+          <select required>
+            <option value="" disabled selected>Select Service</option>
+            <option>Residential Cleaning</option>
+            <option>Commercial Cleaning</option>
+            <option>Deep Cleaning</option>
+            <option>Move-In / Move-Out</option>
+            <option>Carpet Cleaning</option>
+            <option>Post-Construction Cleanup</option>
+          </select>
+          <textarea rows="3" placeholder="Additional details..."></textarea>
+          <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BADGES ========== -->
+  <section class="trust-strip">
+    <div class="container trust-inner">
+      <div class="trust-item">
+        <i class="fas fa-user-shield"></i>
+        <div>
+          <strong>Professional Team</strong>
+          <span>Vetted &amp; trained staff</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-dollar-sign"></i>
+        <div>
+          <strong>Transparent Pricing</strong>
+          <span>No hidden fees</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-clock"></i>
+        <div>
+          <strong>On Time Service</strong>
+          <span>We respect your schedule</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-leaf"></i>
+        <div>
+          <strong>Eco Friendly</strong>
+          <span>Green cleaning products</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2>Our Cleaning Services</h2>
+        <p>From everyday tidying to heavy-duty deep cleans, we have a solution for every space.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>Office &amp; Commercial</h3>
+          <p>Keep your workplace spotless and professional with scheduled commercial cleaning tailored to your business needs.</p>
+          <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-house-chimney"></i></div>
+          <h3>Residential Cleaning</h3>
+          <p>Regular house cleaning services that keep your home fresh, tidy, and comfortable for you and your family.</p>
+          <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-broom"></i></div>
+          <h3>Deep Cleaning</h3>
+          <p>Thorough top-to-bottom cleaning reaching every corner, perfect for seasonal refreshes or special occasions.</p>
+          <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-truck-moving"></i></div>
+          <h3>Move-In / Move-Out</h3>
+          <p>Make your transition seamless with professional cleaning before you move in or after you move out.</p>
+          <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-couch"></i></div>
+          <h3>Carpet &amp; Upholstery</h3>
+          <p>Restore your carpets and furniture to like-new condition with our professional steam cleaning service.</p>
+          <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3>Post-Construction</h3>
+          <p>Eliminate dust, debris, and residue after renovations so your newly built space is move-in ready.</p>
+          <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / WHY US ========== -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-image">
+        <div class="about-image-placeholder">
+          <i class="fas fa-spray-can-sparkles"></i>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-number">10+</span>
+          <span>Years of Experience</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>A Cleaner Space Starts With the Right Team</h2>
+        <p>We combine years of expertise with eco-friendly products and modern techniques to deliver exceptional cleaning results every time.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check-circle"></i> Fully insured and bonded professionals</li>
+          <li><i class="fas fa-check-circle"></i> 100% satisfaction guarantee</li>
+          <li><i class="fas fa-check-circle"></i> Flexible scheduling — evenings &amp; weekends</li>
+          <li><i class="fas fa-check-circle"></i> Eco-friendly, non-toxic cleaning supplies</li>
+          <li><i class="fas fa-check-circle"></i> Customized plans for every client</li>
+        </ul>
+        <a href="#quote" class="btn btn-primary">Get Started Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Rates</span>
+        <h2>Simple, Transparent Pricing</h2>
+        <p>Choose a plan that fits your needs. No hidden fees, no surprises.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>One-Time Clean</h3>
+            <p>Perfect for a single deep clean or special occasion.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">$45</span>
+            <span class="period">/ hour</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Kitchen &amp; bathrooms</li>
+            <li><i class="fas fa-check"></i> All rooms dusted &amp; vacuumed</li>
+            <li><i class="fas fa-check"></i> Floors mopped</li>
+            <li><i class="fas fa-check"></i> Eco-friendly products</li>
+          </ul>
+          <a href="#quote" class="btn btn-outline btn-block">Book Now</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Recurring</h3>
+            <p>Weekly, bi-weekly, or monthly scheduled cleanings.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">$35</span>
+            <span class="period">/ hour</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Everything in One-Time</li>
+            <li><i class="fas fa-check"></i> Priority scheduling</li>
+            <li><i class="fas fa-check"></i> Same team every visit</li>
+            <li><i class="fas fa-check"></i> Discounted hourly rate</li>
+          </ul>
+          <a href="#quote" class="btn btn-primary btn-block">Book Now</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Office &amp; Commercial</h3>
+            <p>Tailored plans for businesses of any size.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">$40</span>
+            <span class="period">/ hour</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Common areas &amp; restrooms</li>
+            <li><i class="fas fa-check"></i> Desk &amp; workstation cleaning</li>
+            <li><i class="fas fa-check"></i> After-hours availability</li>
+            <li><i class="fas fa-check"></i> Custom scope &amp; frequency</li>
+          </ul>
+          <a href="#quote" class="btn btn-outline btn-block">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2>What Our Clients Say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Absolutely fantastic service! Our office has never looked this good. The team is professional and thorough every single time."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JR</div>
+            <div>
+              <strong>James R.</strong>
+              <span>Business Owner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"We've been using CleanPro for over a year now. Reliable, on time, and our home always feels amazing after they visit."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SM</div>
+            <div>
+              <strong>Sarah M.</strong>
+              <span>Homeowner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Their move-out cleaning saved us our full deposit. Worth every penny. I've already recommended them to three friends."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DL</div>
+            <div>
+              <strong>David L.</strong>
+              <span>Tenant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BANNER ========== -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-content">
+        <h2>Get $25 Off Your First Cleaning</h2>
+        <p>New customers receive $25 off their first booking. Limited time offer — book today!</p>
+      </div>
+      <a href="#quote" class="btn btn-white btn-lg">Claim Your Discount</a>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact Us</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Our Office</strong>
+              <p>123 Main Street NW<br>Calgary, AB T2P 1J9</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Phone</strong>
+              <p>(403) 555-1234</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p>info@cleanpro.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon – Sun: 8:00 AM – 6:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <input type="text" placeholder="Subject">
+          <textarea rows="5" placeholder="Your Message..." required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#" class="logo footer-logo">
+            <i class="fas fa-spray-can-sparkles"></i>
+            <span>Clean<strong>Pro</strong></span>
+          </a>
+          <p>Professional cleaning services for homes and businesses. We take pride in delivering spotless results with eco-friendly products and experienced staff.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Commercial</h4>
+          <ul>
+            <li><a href="#">Office Cleaning</a></li>
+            <li><a href="#">Retail Stores</a></li>
+            <li><a href="#">Medical Facilities</a></li>
+            <li><a href="#">Schools &amp; Daycares</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Residential</h4>
+          <ul>
+            <li><a href="#">Regular Cleaning</a></li>
+            <li><a href="#">Deep Cleaning</a></li>
+            <li><a href="#">Move-In / Move-Out</a></li>
+            <li><a href="#">Apartment Cleaning</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Get cleaning tips and exclusive offers delivered to your inbox.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CleanPro. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
